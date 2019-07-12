@@ -25,6 +25,8 @@ do_this()
 run that crazy python module you just created and be amazed.
 You can probably run it directly inside pycharm or you could do it from the command line from the root folder like this for eg `python -m playground.micahj.scratchpad` 
 
+see how the namespacing corresponds to the folder structure below:
+
 ```
 .
 ├── README.md
