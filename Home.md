@@ -30,11 +30,11 @@ You can probably run it directly inside pycharm or you could do it from the comm
 ├── README.md
 ├── docs
 │   └── iamadoc.md
-├── playground
+├── **playground**
 │   ├── __init__.py
-│   ├── micahj
+│   ├── **micahj**
 │   │   ├── __init__.py
-│   │   └── scratchpad.py
+│   │   └── **scratchpad**.py
 │   └── paths.py
 ├── pyhackery
 │   ├── __init__.py
