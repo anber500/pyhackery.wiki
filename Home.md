@@ -50,5 +50,5 @@ You can probably run it directly inside pycharm or you could do it from the comm
 6 directories, 13 files
 ```
 
-2) Also see if you can add a method that takes a 'folder path' as an argument list the contents of that directory  
+2) Also see if you can add a method that takes a 'folder path' as an argument and lists the contents of that directory  
 (hint : you will want to import the os and os.path modules which give you loads of features around the operating system)  
