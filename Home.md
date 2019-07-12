@@ -3,7 +3,7 @@ Welcome to the pyhackery wiki!
 ### Lab 1 
 Create a python module somewhere in your project 
 
-Add one method that takes one argument 'filepath' and prints the contents of the given file to screen
+1) Add one method that takes one argument 'filepath' and prints the contents of the given file to screen
 
 ##### hints: 
 * use a text file you can edit to make life easy
@@ -23,7 +23,7 @@ do_this()
 ```
 
 run that crazy python module you just created and be amazed.
-You can probably run it directly inside pycharm or you could do it prof
+You can probably run it directly inside pycharm or you could do it from the command line from the root folder like this for eg `python -m playground.micahj.scratchpad` 
 
 ```
 .
@@ -49,3 +49,6 @@ You can probably run it directly inside pycharm or you could do it prof
 
 6 directories, 13 files
 ```
+
+2) Also see if you can add a method that takes a 'folder path' as an argument list the contents of that directory  
+(hint : you will want to import the os and os.path modules which give you loads of features around the operating system)  
