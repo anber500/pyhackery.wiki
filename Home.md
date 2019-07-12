@@ -26,3 +26,28 @@ run that crazy python module you just created and be amazed.
 
 hints
 have a look at the builtin python function 'open'
+
+```
+.
+├── README.md
+├── docs
+│   └── iamadoc.md
+├── playground
+│   ├── __init__.py
+│   ├── micahj
+│   │   ├── __init__.py
+│   │   └── scratchpad.py
+│   └── paths.py
+├── pyhackery
+│   ├── __init__.py
+│   ├── awesomeness
+│   │   ├── __init__.py
+│   │   └── awesome.py
+│   ├── hack.py
+│   └── webapi.py
+├── requirements.txt
+└── tests
+    └── test_stuff.py
+
+6 directories, 13 files
+```
