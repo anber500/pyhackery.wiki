@@ -23,9 +23,7 @@ do_this()
 ```
 
 run that crazy python module you just created and be amazed.
-
-hints
-have a look at the builtin python function 'open'
+You can probably run it directly inside pycharm or you could do it prof
 
 ```
 .
