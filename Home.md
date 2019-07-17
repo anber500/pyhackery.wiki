@@ -1,5 +1,10 @@
 Welcome to the pyhackery wiki!
 
+in reverse order 
+### Lab 2
+Think we'll look at some basic data structures and maybe some python oop basics. Then we can work out how we use some of that stuff in relation to some sqlite shenanigans and maybe some web request stuff for fun as well. Stand by.
+We'll look at `[ Lists [], Dictionaries {}, classes, the 'with' statement (like using in dotnet), and some other stuff ]` see what i did there with the square brackets? 
+
 ### Lab 1 
 Create a python module somewhere in your project 
 
