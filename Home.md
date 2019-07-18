@@ -26,7 +26,9 @@ fetch_something_from_dummy_api()
 
 
 
-something for later: https://realpython.com/flask-google-login/
+something(s) for later: 
+* https://realpython.com/flask-google-login/
+* https://www.pygame.org/docs/tut/newbieguide.html
 
 ### Lab 1 
 Create a python module somewhere in your project 
