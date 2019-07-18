@@ -5,6 +5,24 @@ in reverse order
 Think we'll look at some basic data structures and maybe some python oop basics. Then we can work out how we use some of that stuff in relation to some sqlite shenanigans and maybe some web request stuff for fun as well. Stand by.
 We'll look at `[ Lists [], Dictionaries {}, classes, the 'with' statement (like using in dotnet), and some other stuff ]` see what i did there with the square brackets? 
 
+jsonplaceholder is a handy dandy website for reading dummy json data via a web request. Head here and scroll down to check out the resources you can access - https://jsonplaceholder.typicode.com/.
+
+See if you can fetch some of the fakey data by using the 'requests' python library. So you'll have to pip install requests into your virtualenv and then do something like
+
+```
+import requests
+
+def fetch_something_from_dummy_api():
+   data = requests.get(some_url)
+   # then do something with the data - start by dumping it to screen OR even save it to file
+   # remember the json package also has a json.dump(an-open-file) method 
+
+fetch_something_from_dummy_api()
+
+```
+
+
+
 something for later: https://realpython.com/flask-google-login/
 
 ### Lab 1 
