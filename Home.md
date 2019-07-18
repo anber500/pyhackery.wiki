@@ -13,7 +13,10 @@ See if you can fetch some of the fakey data by using the 'requests' python libra
 import requests
 
 def fetch_something_from_dummy_api():
-   data = requests.get(some_url)
+   response = requests.get(some_url)
+   print(response.status_code) # i think
+   data = response.json()
+
    # then do something with the data - start by dumping it to screen OR even save it to file
    # remember the json package also has a json.dump(an-open-file) method 
 
