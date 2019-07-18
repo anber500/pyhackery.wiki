@@ -18,7 +18,7 @@ def fetch_something_from_dummy_api():
    data = response.json()
 
    # then do something with the data - start by dumping it to screen OR even save it to file
-   # remember the json package also has a json.dump(an-open-file) method 
+   # remember the json package also has a json.dump(an-open-file, data) method 
 
 fetch_something_from_dummy_api()
 
