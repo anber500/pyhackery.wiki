@@ -7,7 +7,7 @@ We'll look at `[ Lists [], Dictionaries {}, classes, the 'with' statement (like 
 
 jsonplaceholder is a handy dandy website for reading dummy json data via a web request. Head here and scroll down to check out the resources you can access - https://jsonplaceholder.typicode.com/.
 
-See if you can fetch some of the fakey data by using the 'requests' python library. So you'll have to pip install requests into your virtualenv and then do something like
+Lab Task 1: See if you can fetch some of the fakey data by using the 'requests' python library. So you'll have to pip install requests into your virtualenv and then do something like
 
 ```
 import requests
