@@ -1,5 +1,8 @@
 Welcome to the pyhackery wiki!
 
+Just discovered this today about PyCharm. One of the things that bugs me is if an editor wont let me zoom the font size when you want it. In Pycharm its an editor setting you check to activate: https://www.jetbrains.com/help/pycharm-edu/zooming-in-the-editor.html
+  
+
 in reverse order 
 ### Lab 2
 Think we'll look at some basic data structures and maybe some python oop basics. Then we can work out how we use some of that stuff in relation to some sqlite shenanigans and maybe some web request stuff for fun as well. Stand by.
