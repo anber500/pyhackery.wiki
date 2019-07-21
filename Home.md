@@ -30,7 +30,7 @@ fetch_something_from_dummy_api()
 Lab 2 Part 2:
 See if you can use a list comprehension to filter your request results  
 ```
-   res = [ some_selector(item) for item in data if some_condition(item)] 
+res = [ some_selector(item) for item in data if some_condition(item)] 
 ``` 
 where selector and filter are something like this
 
