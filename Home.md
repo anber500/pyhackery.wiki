@@ -28,7 +28,10 @@ fetch_something_from_dummy_api()
 ```
 
 Lab 2 Part 2:
-See if you can use a list comprehension to filter your request results  `res = [ some_selector(item) for item in data if some_condition(item)] `. 
+See if you can use a list comprehension to filter your request results  
+```
+   res = [ some_selector(item) for item in data if some_condition(item)] 
+``` 
 
 
 something(s) for later: 
