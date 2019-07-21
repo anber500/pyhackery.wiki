@@ -32,7 +32,19 @@ See if you can use a list comprehension to filter your request results
 ```
    res = [ some_selector(item) for item in data if some_condition(item)] 
 ``` 
+where selector and filter are somethijng like this
 
+```
+def some_selector(item):
+   return {
+       "key1": item["key1"],
+       "key2": item["key2"].upper()
+   }
+
+def some_filter(item):
+   return item["key3"}.startswith("waggagwagga")
+
+```
 
 something(s) for later: 
 * https://realpython.com/flask-google-login/
