@@ -32,7 +32,7 @@ See if you can use a list comprehension to filter your request results
 ```
    res = [ some_selector(item) for item in data if some_condition(item)] 
 ``` 
-where selector and filter are somethijng like this
+where selector and filter are something like this
 
 ```
 def some_selector(item):
@@ -42,7 +42,7 @@ def some_selector(item):
    }
 
 def some_filter(item):
-   return item["key3"}.startswith("waggagwagga")
+   return item["key3"].startswith("waggagwagga")
 
 ```
 
