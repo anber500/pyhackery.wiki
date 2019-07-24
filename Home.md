@@ -12,7 +12,8 @@ Also have a look at Flask. See if you can make a teenie tiny website/api
 
 #### links
 * Flask https://flask.palletsprojects.com/en/1.1.x/quickstart/ 
-* https://hub.docker.com/
+* Docker Hub https://hub.docker.com/
+* [Mike's Guides to Learning Boto3 Volume 1: Amazon AWS Connectivity and Basic VPC Networking](https://www.amazon.com/dp/B01N5RCC3V)
 
 ---
 
