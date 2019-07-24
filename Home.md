@@ -1,9 +1,24 @@
 Welcome to the pyhackery wiki!
 
-Just discovered this today about PyCharm. One of the things that bugs me is if an editor wont let me zoom the font size when you want it. In Pycharm its an editor setting you check to activate: https://www.jetbrains.com/help/pycharm-edu/zooming-in-the-editor.html
-  
+## Labs
+in reverse order: 
+```
+geek reference eg -> list(reverse(sorted(['r','a','c','e','c','a','r'])))
+```
 
-in reverse order 
+### Lab 3
+Find some data that interests you on the web. See if you can access the data with the requests library or see if there is a python library built for it. eg the yahoo finance library. 
+Also have a look at Flask. See if you can make a teenie tiny website/api
+
+#### links
+* Flask https://flask.palletsprojects.com/en/1.1.x/quickstart/ 
+
+---
+
+> Just discovered this today about PyCharm. One of the things that bugs me is if an editor wont let me zoom the font size when you want it. In Pycharm its an editor setting you check to activate: https://www.jetbrains.com/help/pycharm-edu/zooming-in-the-editor.html
+  
+---
+
 ### Lab 2
 Think we'll look at some basic data structures and maybe some python oop basics. Then we can work out how we use some of that stuff in relation to some sqlite shenanigans and maybe some web request stuff for fun as well. Stand by.
 We'll look at `[ Lists [], Dictionaries {}, classes, the 'with' statement (like using in dotnet), and some other stuff ]` see what i did there with the square brackets? 
@@ -49,6 +64,8 @@ def some_filter(item):
 something(s) for later: 
 * https://realpython.com/flask-google-login/
 * https://www.pygame.org/docs/tut/newbieguide.html
+
+---
 
 ### Lab 1 
 Create a python module somewhere in your project 
