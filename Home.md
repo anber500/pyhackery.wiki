@@ -10,6 +10,9 @@ geek reference eg -> list(reverse(sorted(['r','a','c','e','c','a','r'])))
 And the dude uses python in his examples... which makes it twice as cool 
 * [Learn Docker in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=YFl2mCHdv24)
 * [Docker Compose in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=lwBOSo5nhlE)
+
+Maybe something for later later later
+* [Kubernetes for Beginners - Docker Introduction](https://www.youtube.com/watch?v=rmf04ylI2K0)
 ---
 ### Lab 4
 
