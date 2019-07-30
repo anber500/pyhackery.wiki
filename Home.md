@@ -9,11 +9,11 @@ geek reference eg -> list(reverse(sorted(['r','a','c','e','c','a','r'])))
 #### 2 really good docker references - just for whenever you want to explore this
 * [Learn Docker in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=YFl2mCHdv24)
 * [Docker Compose in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=lwBOSo5nhlE)
-
+---
 ### Lab 4
 
-
-### Lab 3
+---
+### Lab 3  (31 July)
 Find some data that interests you on the web. See if you can access the data with the requests library or see if there is a python library built for it. eg the yahoo finance library. 
 Also have a look at Flask. See if you can make a teenie tiny website/api
 
