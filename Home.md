@@ -7,6 +7,7 @@ geek reference eg -> list(reverse(sorted(['r','a','c','e','c','a','r'])))
 ```
 
 #### 2 really good docker references - just for whenever you want to explore this
+And the dude uses python in his examples... which makes it twice as cool 
 * [Learn Docker in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=YFl2mCHdv24)
 * [Docker Compose in 12 Minutes - Jake Wright](https://www.youtube.com/watch?v=lwBOSo5nhlE)
 ---
